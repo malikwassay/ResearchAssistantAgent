@@ -1,0 +1,72 @@
+Data Science: Methods, Tools, and the Modern Data Stack
+
+Data Science is an interdisciplinary field that uses scientific methods, algorithms, and systems to extract knowledge and insights from structured and unstructured data. It combines expertise from statistics, computer science, domain knowledge, and communication to drive data-informed decision making.
+
+The Data Science Workflow
+
+1. Problem Definition: Translating a business question into a data science problem. Defining success metrics and understanding constraints.
+
+2. Data Collection: Gathering data from databases, APIs, web scraping, sensors, surveys, and third-party providers. Key concerns: data availability, access rights, and collection frequency.
+
+3. Exploratory Data Analysis (EDA): Understanding data distributions, correlations, missing values, and outliers through statistical summaries and visualizations. Tools: Pandas profiling, Seaborn, Plotly.
+
+4. Data Preprocessing and Cleaning: Handling missing values (imputation, deletion), removing duplicates, correcting data types, addressing outliers, and normalizing/scaling features.
+
+5. Feature Engineering: Creating new informative features from raw data. Techniques include: aggregations, time-based features, interaction terms, target encoding, and embeddings.
+
+6. Model Building: Selecting algorithms, training models, and tuning hyperparameters. Iterative process involving cross-validation and performance evaluation.
+
+7. Model Evaluation: Testing model performance on held-out data using appropriate metrics. Assessing business impact and ROI.
+
+8. Deployment and Monitoring: Packaging models for production (API endpoints, batch jobs), monitoring for data drift and model degradation, and retraining as needed.
+
+Statistics Foundations
+
+Descriptive Statistics: Measures of central tendency (mean, median, mode), dispersion (variance, standard deviation, IQR), and distribution shape (skewness, kurtosis).
+
+Inferential Statistics: Drawing conclusions about populations from samples. Key concepts: hypothesis testing (p-values, t-tests, chi-squared tests, ANOVA), confidence intervals, and statistical significance.
+
+Probability Distributions: Normal, Binomial, Poisson, Exponential, and their applications in modeling real-world phenomena.
+
+Bayesian Statistics: Updating beliefs with new evidence using Bayes' theorem. Enables uncertainty quantification and is foundational to probabilistic machine learning.
+
+A/B Testing: Controlled experiments comparing two variants. Requires careful experimental design, statistical power analysis, and careful interpretation to avoid pitfalls like p-hacking and peeking.
+
+The Modern Data Stack
+
+Data Ingestion: Tools like Fivetran, Airbyte, and Apache Kafka for extracting data from sources and loading into data warehouses.
+
+Data Warehouses: Cloud-based columnar storage optimized for analytical queries. BigQuery (Google), Snowflake, Redshift (AWS), Databricks.
+
+Data Transformation: dbt (data build tool) for transforming raw data in the warehouse using SQL and version-controlled models.
+
+Data Orchestration: Apache Airflow, Prefect, and Dagster for scheduling and monitoring data pipelines.
+
+Business Intelligence (BI) and Visualization: Tableau, Looker, Power BI, and Metabase for creating interactive dashboards and reports for business stakeholders.
+
+Data Quality: Great Expectations, Soda, and dbt tests for automated data validation and anomaly detection.
+
+Feature Stores: Feast, Tecton — centralized repositories for ML features ensuring consistency between training and serving.
+
+Advanced Analytics Techniques
+
+Time Series Analysis: Modeling temporal data with seasonality, trends, and autocorrelation. Methods: ARIMA, SARIMA, Prophet, LSTM, Temporal Fusion Transformer.
+
+Natural Language Processing (NLP): Sentiment analysis, topic modeling (LDA), named entity recognition, and text classification applied to business text data.
+
+Recommendation Systems: Collaborative filtering, content-based filtering, and hybrid approaches. Matrix factorization, deep learning-based systems (Two-Tower models).
+
+Anomaly Detection: Identifying unusual patterns using statistical methods (Z-score, IQR), isolation forests, autoencoders, and time-series specific algorithms.
+
+Causal Inference: Moving beyond correlation to establish causation using techniques like difference-in-differences, regression discontinuity, instrumental variables, and propensity score matching.
+
+Data Governance and Ethics
+
+Data Privacy: GDPR, CCPA compliance. Techniques: data anonymization, differential privacy, federated learning.
+
+Bias and Fairness: Ensuring ML models do not discriminate against protected groups. Frameworks: Fairlearn, IBM AI Fairness 360.
+
+Data Lineage: Tracking where data comes from, how it transforms, and how it is used. Tools: Apache Atlas, DataHub, Marquez.
+
+Careers in Data Science
+Roles: Data Analyst, Data Scientist, ML Engineer, Data Engineer, Analytics Engineer, Research Scientist. Key skills: Python/R, SQL, statistics, machine learning, communication, and domain expertise. The field continues to grow with increasing demand across all industries.

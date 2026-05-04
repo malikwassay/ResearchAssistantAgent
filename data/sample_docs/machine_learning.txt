@@ -1,0 +1,60 @@
+Machine Learning: Algorithms, Techniques, and Best Practices
+
+Machine Learning (ML) is a branch of artificial intelligence that enables computer systems to learn from data and improve performance on tasks without being explicitly programmed for each step. The field has transformed from academic research into one of the most impactful technological domains.
+
+Core Concepts
+
+Training Data: ML models learn patterns from labeled or unlabeled datasets. Data quality and quantity are critical to model performance. Common data issues include class imbalance, missing values, outliers, and distribution shift.
+
+Features and Feature Engineering: Raw data must be converted into meaningful numerical representations (features). Feature engineering involves selecting, transforming, and creating variables that help the model learn better. Techniques include normalization, one-hot encoding, embeddings, and dimensionality reduction.
+
+Model Training: The process of optimizing model parameters (weights) on training data. This is done using optimization algorithms such as gradient descent and backpropagation, minimizing a loss function that measures prediction error.
+
+Overfitting and Underfitting: Overfitting occurs when a model learns training data too well and fails on new data. Underfitting occurs when a model is too simple to capture the underlying patterns. Regularization techniques (L1/L2, dropout, early stopping) combat overfitting.
+
+Learning Paradigms
+
+Supervised Learning: The model learns from labeled training examples. Common tasks:
+- Classification: Predicting discrete categories (spam/not spam, disease/healthy)
+- Regression: Predicting continuous values (house prices, stock prices)
+Algorithms: Linear/Logistic Regression, Decision Trees, Random Forest, Support Vector Machines, Gradient Boosting (XGBoost, LightGBM), Neural Networks.
+
+Unsupervised Learning: The model finds structure in unlabeled data.
+- Clustering: Grouping similar data points (K-Means, DBSCAN, Hierarchical Clustering)
+- Dimensionality Reduction: PCA, t-SNE, UMAP
+- Generative Models: VAEs, GANs, Diffusion Models
+
+Semi-supervised Learning: Combines small amounts of labeled data with large amounts of unlabeled data, reducing annotation costs while maintaining performance.
+
+Self-supervised Learning: The model generates its own supervisory signal from raw data. This is how LLMs are pre-trained — predicting the next token in a sequence. Other examples: contrastive learning (SimCLR, CLIP), masked image modeling.
+
+Reinforcement Learning: An agent learns through trial and error, receiving rewards for desired behaviors. Key components: environment, agent, action space, observation space, reward function, policy. Algorithms: Q-Learning, DQN, PPO, SAC, A3C.
+
+Deep Learning Architectures
+
+Feedforward Neural Networks (FNNs): Basic architecture with input, hidden, and output layers. Each neuron applies a weighted sum followed by an activation function (ReLU, sigmoid, tanh).
+
+Convolutional Neural Networks (CNNs): Specialized for grid-structured data (images). Use convolutional filters to detect spatial features. Key architectures: AlexNet, VGG, ResNet, EfficientNet, Vision Transformer (ViT).
+
+Recurrent Neural Networks (RNNs) and LSTMs: Process sequential data by maintaining hidden state across time steps. LSTMs add gating mechanisms to handle long-range dependencies. Largely replaced by Transformers for most tasks.
+
+Transformers: Use self-attention to model relationships between all positions in a sequence simultaneously. Scalable and parallelizable. Foundation for BERT, GPT, T5, and most modern NLP models.
+
+Diffusion Models: Generate data by learning to reverse a noise-addition process. State-of-the-art for image generation (Stable Diffusion, DALL-E 3, Midjourney).
+
+Model Evaluation Metrics
+
+Classification: Accuracy, Precision, Recall, F1 Score, AUC-ROC, Confusion Matrix.
+Regression: MSE, RMSE, MAE, R-squared.
+NLP: BLEU, ROUGE, Perplexity, BERTScore.
+Generation: FID (Frechet Inception Distance) for image quality.
+
+MLOps and Production
+Deploying ML models in production requires: data pipelines, model versioning, A/B testing, monitoring for data drift, model retraining strategies, and infrastructure management. Tools: MLflow, Weights & Biases, DVC, Kubeflow, SageMaker, Vertex AI.
+
+Current Research Frontiers
+- Foundation Models: Large pre-trained models adapted to downstream tasks via fine-tuning or prompting.
+- Few-shot and Zero-shot Learning: Generalizing to new tasks with minimal examples.
+- Continual Learning: Learning new tasks without forgetting previous ones (catastrophic forgetting).
+- Efficient Training: Methods like LoRA, QLoRA, and Flash Attention reduce compute requirements.
+- Interpretability: Understanding model decisions through attention visualization, SHAP, LIME, and probing.

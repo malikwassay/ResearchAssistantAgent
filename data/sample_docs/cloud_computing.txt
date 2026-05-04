@@ -1,0 +1,73 @@
+Cloud Computing: Architecture, Services, and Best Practices
+
+Cloud computing delivers computing services — servers, storage, databases, networking, software, analytics, and intelligence — over the internet ("the cloud") on a pay-as-you-go basis. It eliminates the need for organizations to own and maintain physical data centers and servers.
+
+Service Models
+
+Infrastructure as a Service (IaaS): Provides virtualized computing resources over the internet. Users manage OS, middleware, and applications while the cloud provider manages hardware, networking, and virtualization. Examples: AWS EC2, Azure Virtual Machines, Google Compute Engine.
+
+Platform as a Service (PaaS): Provides a platform allowing developers to build, run, and manage applications without managing infrastructure. Examples: AWS Elastic Beanstalk, Google App Engine, Heroku, Azure App Service.
+
+Software as a Service (SaaS): Delivers software applications over the internet on a subscription basis. Examples: Salesforce, Microsoft 365, Slack, Google Workspace, Zoom.
+
+Function as a Service (FaaS) / Serverless: Event-driven execution of code without managing servers. Examples: AWS Lambda, Google Cloud Functions, Azure Functions. Auto-scales to zero, billed per invocation.
+
+Deployment Models
+
+Public Cloud: Services delivered over the public internet and shared across organizations. Most cost-effective. Major providers: Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP).
+
+Private Cloud: Cloud infrastructure operated solely for a single organization, either on-premises or hosted by a third party. Greater control and security.
+
+Hybrid Cloud: Combination of public and private clouds connected by technology enabling data and application portability. Common for data-sensitive workloads.
+
+Multi-Cloud: Using services from multiple cloud providers to avoid vendor lock-in and optimize for cost, performance, and compliance.
+
+Major Cloud Providers
+
+Amazon Web Services (AWS): Market leader with the broadest service catalog (200+ services). Key services: EC2 (compute), S3 (object storage), RDS (managed databases), Lambda (serverless), SageMaker (ML), CloudFormation (IaC).
+
+Microsoft Azure: Strong enterprise integration with Microsoft products. Key services: Azure VMs, Azure Blob Storage, Azure SQL Database, Azure Functions, Azure AI Services, AKS (Kubernetes).
+
+Google Cloud Platform (GCP): Known for data analytics and ML services. Key services: Compute Engine, Cloud Storage, BigQuery (data warehouse), GKE (Kubernetes), Vertex AI, Cloud Spanner.
+
+Core Cloud Services
+
+Compute: Virtual machines, containers (Docker, Kubernetes), serverless functions. Auto-scaling groups dynamically adjust capacity based on demand.
+
+Storage: Object storage (S3, GCS, Azure Blob) for unstructured data; block storage for VM disks; file storage for shared access; database services (relational, NoSQL, in-memory, time-series).
+
+Networking: Virtual Private Clouds (VPC), load balancers, CDN (CloudFront, Cloudflare), DNS, VPN, Direct Connect/ExpressRoute for dedicated connections.
+
+Security: IAM (Identity and Access Management), encryption at rest and in transit, secrets management (AWS Secrets Manager, HashiCorp Vault), Web Application Firewalls, DDoS protection.
+
+Monitoring and Observability: CloudWatch (AWS), Azure Monitor, Google Cloud Monitoring, plus third-party tools like Datadog, New Relic, Grafana, and Prometheus.
+
+Containerization and Orchestration
+
+Docker: Packages applications and their dependencies into lightweight, portable containers. Images are built from Dockerfiles and stored in container registries (Docker Hub, ECR, GCR).
+
+Kubernetes (K8s): Open-source container orchestration platform. Manages deployment, scaling, and operation of containerized applications. Key concepts: Pods, Services, Deployments, ConfigMaps, Ingress. Managed K8s: EKS (AWS), GKE (Google), AKS (Azure).
+
+Infrastructure as Code (IaC)
+
+IaC manages and provisions infrastructure through code rather than manual processes. Benefits: version control, reproducibility, automation.
+- Terraform: Cloud-agnostic IaC tool using HashiCorp Configuration Language (HCL). Supports all major providers.
+- AWS CloudFormation: AWS-native IaC using YAML/JSON templates.
+- Pulumi: IaC using general-purpose programming languages (Python, TypeScript, Go).
+- Ansible: Configuration management and application deployment.
+
+Cloud Cost Optimization
+- Right-sizing: Choosing appropriate instance types and sizes.
+- Reserved Instances / Savings Plans: Committing to usage for 1-3 years for 30-70% discounts.
+- Spot/Preemptible Instances: Using spare capacity at 60-90% discounts for interruptible workloads.
+- Auto-scaling: Automatically adjusting capacity to match demand.
+- Data transfer optimization: Minimizing cross-region and internet egress costs.
+
+Cloud Security Best Practices
+- Apply the principle of least privilege for IAM roles and policies.
+- Enable multi-factor authentication (MFA) for all accounts.
+- Encrypt data at rest and in transit.
+- Enable CloudTrail/Audit Logs for all actions.
+- Regularly rotate access keys and credentials.
+- Use VPCs and security groups to restrict network access.
+- Implement automated security scanning in CI/CD pipelines.
